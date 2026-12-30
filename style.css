@@ -1,7 +1,10 @@
+/* General Styling */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
 html {
@@ -9,187 +12,320 @@ html {
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f1f8f2;
+    background-color: #f4f7f5;
     color: #222;
-    line-height: 1.6;
 }
 
+
+/* Header */
+
 header {
-    background: #075b35;
+    background-color: #163b32;
     color: white;
     text-align: center;
-    padding: 30px 10px;
+    padding: 30px 15px;
 }
 
 header h1 {
     font-size: 32px;
+    margin-bottom: 10px;
 }
 
+header p {
+    font-size: 18px;
+}
+
+
+/* Navigation */
+
 nav {
-    background: #123d2a;
+    background-color: #0d2922;
     padding: 15px;
     text-align: center;
-    position: sticky;
-    top: 0;
-    z-index: 10;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 8px;
-    font-weight: bold;
-    display: inline-block;
+    margin: 0 20px;
+    font-size: 16px;
 }
 
 nav a:hover {
-    color: #ffd447;
+    color: #35e0c1;
 }
 
-main {
-    width: 90%;
+
+/* Welcome Section */
+
+.welcome {
+    position: relative;
+    overflow: hidden;
+    background-color: #163b32;
+    color: white;
+    text-align: center;
+    padding: 65px 15px;
+    min-height: 240px;
+}
+
+.welcome-content {
+    position: relative;
+    z-index: 2;
+}
+
+.welcome h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.welcome h3 {
+    color: #35e0c1;
+    margin-bottom: 25px;
+    min-height: 25px;
+}
+
+#particles-js {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.menu-link {
+    display: inline-block;
+    background-color: #16865d;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+
+.menu-link:hover {
+    background-color: #0b6040;
+}
+
+
+/* Food Menu */
+
+#menu {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#menu h2 {
+    color: #163b32;
+    margin-bottom: 25px;
+}
+
+
+/* Search */
+
+#searchInput {
+    width: 80%;
+    max-width: 450px;
+    padding: 12px;
+    margin-bottom: 30px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+
+/* Food Container */
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
     max-width: 1100px;
     margin: auto;
 }
 
-section {
-    background: white;
-    margin: 25px 0;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 2px 10px #00000015;
-    scroll-margin-top: 85px;
-}
 
-section h2 {
-    color: #075b35;
-    margin-bottom: 15px;
-}
-
-.hero {
-    background: linear-gradient(120deg, #075b35, #249b5b);
-    color: white;
-    text-align: center;
-    padding: 55px 20px;
-}
-
-.hero h2 {
-    color: white;
-    font-size: 32px;
-}
-
-button {
-    background: #087a42;
-    color: white;
-    border: none;
-    padding: 10px 16px;
-    margin: 7px 4px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 15px;
-}
-
-button:hover {
-    background: #034d2a;
-}
-
-input {
-    width: 100%;
-    max-width: 400px;
-    padding: 12px;
-    margin: 10px 0;
-    border: 1px solid #aaa;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-.result {
-    margin-top: 12px;
-    color: #075b35;
-    font-weight: bold;
-}
-
-.food-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 18px;
-    margin-top: 20px;
-}
+/* Food Cards */
 
 .food-card {
-    background: #f0f8f1;
-    border: 1px solid #c9dfcc;
-    padding: 18px;
+    background-color: white;
     border-radius: 10px;
-    text-align: center;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s;
+    transform-style: preserve-3d;
 }
 
-.food-card h3 {
-    color: #075b35;
-    margin-bottom: 8px;
-}
-
-.food-card p {
-    font-weight: bold;
-}
-
-.bill {
-    background: #eef7ef;
-    padding: 18px;
-    margin-top: 20px;
+.food-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
     border-radius: 8px;
 }
 
-.bill p, .bill h3 {
-    margin: 8px 0;
+.food-card h3 {
+    margin: 15px 0 10px;
+    color: #163b32;
 }
 
-.cart-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    border-bottom: 1px solid #ddd;
-    padding: 12px 0;
+.food-card p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
 }
 
-.cart-row button {
-    padding: 6px 11px;
+
+/* Buttons */
+
+button {
+    background-color: #16865d;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
 }
 
-.remove-btn, .remove-all {
-    background: #c62828;
+button:hover {
+    background-color: #0b6040;
 }
 
-.remove-btn:hover, .remove-all:hover {
-    background: #8e1717;
+
+/* Shopping Cart */
+
+#cart {
+    padding: 40px 20px;
+    background-color: #eaf3ee;
+    text-align: center;
 }
+
+#cart h2 {
+    color: #163b32;
+    margin-bottom: 25px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* Cart Table */
+
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #163b32;
+    color: white;
+}
+
+td button {
+    margin: 3px;
+    padding: 7px 11px;
+}
+
+
+/* Bill */
+
+.bill {
+    background-color: white;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.bill h2 {
+    text-align: center;
+}
+
+.bill p {
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+.bill h3 {
+    color: #16865d;
+    margin: 20px 0;
+}
+
+.bill button {
+    width: 100%;
+    padding: 13px;
+    font-size: 16px;
+}
+
+#orderResult {
+    text-align: center;
+    color: #16865d;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* Footer */
 
 footer {
-    background: #123d2a;
+    background-color: #163b32;
     color: white;
     text-align: center;
     padding: 20px;
-    margin-top: 30px;
 }
 
-@media (max-width: 600px) {
-    header h1 {
-        font-size: 24px;
+footer p {
+    margin: 5px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
     }
 
     nav a {
-        margin: 5px;
-        font-size: 13px;
+        margin: 0 8px;
+        font-size: 14px;
     }
 
-    section {
-        padding: 17px;
-    }
-
-    .hero h2 {
+    header h1 {
         font-size: 25px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    #searchInput {
+        width: 100%;
+    }
+
+    .welcome h2 {
+        font-size: 22px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        font-size: 12px;
     }
 }
